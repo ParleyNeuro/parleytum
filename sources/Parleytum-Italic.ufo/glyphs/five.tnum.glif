@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five.tnum" format="2">
+  <advance width="676"/>
+  <outline>
+    <contour>
+      <point x="215" y="632" type="line"/>
+      <point x="623" y="632" type="line"/>
+      <point x="635" y="700" type="line"/>
+      <point x="227" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="229" y="700" type="line"/>
+      <point x="138" y="329" type="line"/>
+      <point x="213" y="329" type="line"/>
+      <point x="305" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="174" y="402" type="curve"/>
+      <point x="161" y="325" type="line"/>
+      <point x="208" y="351"/>
+      <point x="285" y="369"/>
+      <point x="353" y="369" type="curve" smooth="yes"/>
+      <point x="464" y="369"/>
+      <point x="527" y="307"/>
+      <point x="511" y="214" type="curve" smooth="yes"/>
+      <point x="494" y="120"/>
+      <point x="405" y="57"/>
+      <point x="287" y="57" type="curve" smooth="yes"/>
+      <point x="204" y="57"/>
+      <point x="133" y="96"/>
+      <point x="110" y="154" type="curve"/>
+      <point x="42" y="119" type="line"/>
+      <point x="73" y="41"/>
+      <point x="167" y="-11"/>
+      <point x="275" y="-11" type="curve" smooth="yes"/>
+      <point x="440" y="-11"/>
+      <point x="566" y="79"/>
+      <point x="590" y="214" type="curve" smooth="yes"/>
+      <point x="613" y="348"/>
+      <point x="523" y="438"/>
+      <point x="365" y="438" type="curve" smooth="yes"/>
+      <point x="289" y="438"/>
+      <point x="213" y="423"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

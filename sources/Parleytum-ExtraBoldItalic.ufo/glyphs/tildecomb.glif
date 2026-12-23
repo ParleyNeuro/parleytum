@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="49" y="532" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-103" y="655" type="curve"/>
+      <point x="-21" y="637" type="line"/>
+      <point x="-16" y="649"/>
+      <point x="-11" y="657"/>
+      <point x="-9" y="657" type="curve" smooth="yes"/>
+      <point x="7" y="657"/>
+      <point x="27" y="650"/>
+      <point x="42" y="640" type="curve" smooth="yes"/>
+      <point x="68" y="621"/>
+      <point x="108" y="609"/>
+      <point x="142" y="609" type="curve" smooth="yes"/>
+      <point x="186" y="609"/>
+      <point x="231" y="648"/>
+      <point x="253" y="705" type="curve"/>
+      <point x="170" y="723" type="line"/>
+      <point x="165" y="711"/>
+      <point x="161" y="703"/>
+      <point x="159" y="703" type="curve" smooth="yes"/>
+      <point x="143" y="703"/>
+      <point x="122" y="710"/>
+      <point x="107" y="720" type="curve" smooth="yes"/>
+      <point x="81" y="739"/>
+      <point x="42" y="751"/>
+      <point x="7" y="751" type="curve" smooth="yes"/>
+      <point x="-37" y="751"/>
+      <point x="-81" y="712"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

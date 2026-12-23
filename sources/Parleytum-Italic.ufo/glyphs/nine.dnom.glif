@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.dnom" format="2">
+  <advance width="388"/>
+  <outline>
+    <contour>
+      <point x="364" y="292" type="curve" smooth="yes"/>
+      <point x="378" y="376"/>
+      <point x="326" y="427"/>
+      <point x="224" y="427" type="curve" smooth="yes"/>
+      <point x="122" y="427"/>
+      <point x="52" y="376"/>
+      <point x="37" y="292" type="curve" smooth="yes"/>
+      <point x="22" y="208"/>
+      <point x="75" y="158"/>
+      <point x="177" y="158" type="curve" smooth="yes"/>
+      <point x="279" y="158"/>
+      <point x="349" y="208"/>
+    </contour>
+    <contour>
+      <point x="302" y="292" type="curve" smooth="yes"/>
+      <point x="292" y="239"/>
+      <point x="253" y="211"/>
+      <point x="186" y="211" type="curve" smooth="yes"/>
+      <point x="120" y="211"/>
+      <point x="90" y="239"/>
+      <point x="99" y="292" type="curve" smooth="yes"/>
+      <point x="108" y="345"/>
+      <point x="148" y="373"/>
+      <point x="215" y="373" type="curve" smooth="yes"/>
+      <point x="281" y="373"/>
+      <point x="311" y="345"/>
+    </contour>
+    <contour>
+      <point x="364" y="292" type="curve"/>
+      <point x="302" y="292" type="line"/>
+      <point x="295" y="255"/>
+      <point x="244" y="196"/>
+      <point x="45" y="0" type="curve"/>
+      <point x="123" y="0" type="line"/>
+      <point x="306" y="180"/>
+      <point x="354" y="239"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

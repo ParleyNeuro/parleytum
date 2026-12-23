@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="infinity" format="2">
+  <advance width="873"/>
+  <unicode hex="221E"/>
+  <outline>
+    <contour>
+      <point x="28" y="308" type="curve" smooth="yes"/>
+      <point x="28" y="182"/>
+      <point x="117" y="108"/>
+      <point x="268" y="108" type="curve" smooth="yes"/>
+      <point x="419" y="108"/>
+      <point x="508" y="182"/>
+      <point x="508" y="308" type="curve" smooth="yes"/>
+      <point x="508" y="434"/>
+      <point x="419" y="508"/>
+      <point x="268" y="508" type="curve" smooth="yes"/>
+      <point x="117" y="508"/>
+      <point x="28" y="434"/>
+    </contour>
+    <contour>
+      <point x="171" y="308" type="curve" smooth="yes"/>
+      <point x="171" y="369"/>
+      <point x="203" y="399"/>
+      <point x="268" y="399" type="curve" smooth="yes"/>
+      <point x="333" y="399"/>
+      <point x="365" y="369"/>
+      <point x="365" y="308" type="curve" smooth="yes"/>
+      <point x="365" y="247"/>
+      <point x="333" y="217"/>
+      <point x="268" y="217" type="curve" smooth="yes"/>
+      <point x="203" y="217"/>
+      <point x="171" y="247"/>
+    </contour>
+    <contour>
+      <point x="365" y="308" type="curve" smooth="yes"/>
+      <point x="365" y="182"/>
+      <point x="454" y="108"/>
+      <point x="605" y="108" type="curve" smooth="yes"/>
+      <point x="756" y="108"/>
+      <point x="845" y="182"/>
+      <point x="845" y="308" type="curve" smooth="yes"/>
+      <point x="845" y="434"/>
+      <point x="756" y="508"/>
+      <point x="605" y="508" type="curve" smooth="yes"/>
+      <point x="454" y="508"/>
+      <point x="365" y="434"/>
+    </contour>
+    <contour>
+      <point x="508" y="308" type="curve" smooth="yes"/>
+      <point x="508" y="369"/>
+      <point x="540" y="399"/>
+      <point x="605" y="399" type="curve" smooth="yes"/>
+      <point x="670" y="399"/>
+      <point x="702" y="369"/>
+      <point x="702" y="308" type="curve" smooth="yes"/>
+      <point x="702" y="247"/>
+      <point x="670" y="217"/>
+      <point x="605" y="217" type="curve" smooth="yes"/>
+      <point x="540" y="217"/>
+      <point x="508" y="247"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

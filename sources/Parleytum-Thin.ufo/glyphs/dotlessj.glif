@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessj" format="2">
+  <advance width="194"/>
+  <unicode hex="0237"/>
+  <anchor x="97" y="508" name="top"/>
+  <anchor x="97" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="108" y="508" type="line"/>
+      <point x="86" y="508" type="line"/>
+      <point x="86" y="-60" type="line" smooth="yes"/>
+      <point x="86" y="-146"/>
+      <point x="36" y="-196"/>
+      <point x="-50" y="-196" type="curve"/>
+      <point x="-53" y="-216" type="line"/>
+      <point x="49" y="-216"/>
+      <point x="108" y="-158"/>
+      <point x="108" y="-60" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

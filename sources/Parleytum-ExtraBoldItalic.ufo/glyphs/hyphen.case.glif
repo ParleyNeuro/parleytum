@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen.case" format="2">
+  <advance width="388"/>
+  <outline>
+    <contour>
+      <point x="46" y="294" type="line"/>
+      <point x="356" y="294" type="line"/>
+      <point x="379" y="427" type="line"/>
+      <point x="69" y="427" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

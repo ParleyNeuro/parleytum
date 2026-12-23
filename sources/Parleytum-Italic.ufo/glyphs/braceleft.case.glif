@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="braceleft.case" format="2">
+  <advance width="340"/>
+  <outline>
+    <contour>
+      <point x="399" y="726" type="curve"/>
+      <point x="410" y="790" type="line"/>
+      <point x="309" y="790"/>
+      <point x="237" y="735"/>
+      <point x="222" y="644" type="curve" smooth="yes"/>
+      <point x="188" y="453" type="line" smooth="yes"/>
+      <point x="178" y="399"/>
+      <point x="137" y="366"/>
+      <point x="79" y="366" type="curve"/>
+      <point x="68" y="304" type="line"/>
+      <point x="169" y="304"/>
+      <point x="241" y="361"/>
+      <point x="258" y="453" type="curve" smooth="yes"/>
+      <point x="291" y="644" type="line" smooth="yes"/>
+      <point x="300" y="695"/>
+      <point x="341" y="726"/>
+    </contour>
+    <contour>
+      <point x="250" y="-120" type="curve"/>
+      <point x="261" y="-56" type="line"/>
+      <point x="203" y="-56"/>
+      <point x="173" y="-25"/>
+      <point x="182" y="26" type="curve" smooth="yes"/>
+      <point x="216" y="217" type="line" smooth="yes"/>
+      <point x="232" y="309"/>
+      <point x="180" y="366"/>
+      <point x="79" y="366" type="curve"/>
+      <point x="68" y="304" type="line"/>
+      <point x="126" y="304"/>
+      <point x="156" y="271"/>
+      <point x="146" y="217" type="curve" smooth="yes"/>
+      <point x="112" y="26" type="line" smooth="yes"/>
+      <point x="96" y="-65"/>
+      <point x="149" y="-120"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

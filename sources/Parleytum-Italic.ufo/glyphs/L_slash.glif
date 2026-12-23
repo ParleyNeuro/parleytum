@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash" format="2">
+  <advance width="548"/>
+  <unicode hex="0141"/>
+  <outline>
+    <contour>
+      <point x="30" y="0" type="line"/>
+      <point x="112" y="0" type="line"/>
+      <point x="235" y="700" type="line"/>
+      <point x="153" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="71" y="0" type="line"/>
+      <point x="492" y="0" type="line"/>
+      <point x="505" y="71" type="line"/>
+      <point x="84" y="71" type="line"/>
+    </contour>
+    <contour>
+      <point x="10" y="216" type="line"/>
+      <point x="293" y="359" type="line"/>
+      <point x="307" y="438" type="line"/>
+      <point x="24" y="295" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

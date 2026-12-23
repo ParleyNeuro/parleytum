@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglleft" format="2">
+  <advance width="273"/>
+  <unicode hex="2039"/>
+  <outline>
+    <contour>
+      <point x="37" y="241" type="line"/>
+      <point x="120" y="86" type="line"/>
+      <point x="203" y="86" type="line"/>
+      <point x="121" y="241" type="line"/>
+      <point x="258" y="396" type="line"/>
+      <point x="174" y="396" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

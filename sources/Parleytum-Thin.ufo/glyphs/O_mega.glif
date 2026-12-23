@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omega" format="2">
+  <advance width="812"/>
+  <unicode hex="03A9"/>
+  <unicode hex="2126"/>
+  <outline>
+    <contour>
+      <point x="272" y="10" type="curve"/>
+      <point x="292" y="10" type="line"/>
+      <point x="129" y="235"/>
+      <point x="59" y="341"/>
+      <point x="59" y="364" type="curve" smooth="yes"/>
+      <point x="59" y="569"/>
+      <point x="187" y="690"/>
+      <point x="406" y="690" type="curve" smooth="yes"/>
+      <point x="625" y="690"/>
+      <point x="753" y="569"/>
+      <point x="753" y="364" type="curve" smooth="yes"/>
+      <point x="753" y="343"/>
+      <point x="667" y="212"/>
+      <point x="520" y="10" type="curve"/>
+      <point x="540" y="10" type="line"/>
+      <point x="689" y="215"/>
+      <point x="776" y="346"/>
+      <point x="776" y="364" type="curve" smooth="yes"/>
+      <point x="776" y="583"/>
+      <point x="639" y="711"/>
+      <point x="406" y="711" type="curve" smooth="yes"/>
+      <point x="173" y="711"/>
+      <point x="36" y="583"/>
+      <point x="36" y="364" type="curve" smooth="yes"/>
+      <point x="36" y="344"/>
+      <point x="107" y="238"/>
+    </contour>
+    <contour>
+      <point x="66" y="0" type="line"/>
+      <point x="291" y="0" type="line"/>
+      <point x="291" y="21" type="line"/>
+      <point x="66" y="21" type="line"/>
+    </contour>
+    <contour>
+      <point x="521" y="0" type="line"/>
+      <point x="746" y="0" type="line"/>
+      <point x="746" y="21" type="line"/>
+      <point x="521" y="21" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

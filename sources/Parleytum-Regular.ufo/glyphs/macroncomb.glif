@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macroncomb" format="2">
+  <unicode hex="0304"/>
+  <anchor x="0" y="512" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-130" y="635" type="line"/>
+      <point x="130" y="635" type="line"/>
+      <point x="130" y="697" type="line"/>
+      <point x="-130" y="697" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

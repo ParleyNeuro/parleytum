@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.subs" format="2">
+  <advance width="388"/>
+  <unicode hex="2086"/>
+  <outline>
+    <contour>
+      <point x="-14" y="3" type="curve" smooth="yes"/>
+      <point x="-29" y="-81"/>
+      <point x="24" y="-132"/>
+      <point x="126" y="-132" type="curve" smooth="yes"/>
+      <point x="228" y="-132"/>
+      <point x="298" y="-81"/>
+      <point x="313" y="3" type="curve" smooth="yes"/>
+      <point x="328" y="87"/>
+      <point x="275" y="138"/>
+      <point x="173" y="138" type="curve" smooth="yes"/>
+      <point x="71" y="138"/>
+      <point x="1" y="87"/>
+    </contour>
+    <contour>
+      <point x="48" y="3" type="curve" smooth="yes"/>
+      <point x="57" y="56"/>
+      <point x="97" y="84"/>
+      <point x="164" y="84" type="curve" smooth="yes"/>
+      <point x="230" y="84"/>
+      <point x="260" y="56"/>
+      <point x="251" y="3" type="curve" smooth="yes"/>
+      <point x="241" y="-50"/>
+      <point x="202" y="-78"/>
+      <point x="135" y="-78" type="curve" smooth="yes"/>
+      <point x="69" y="-78"/>
+      <point x="39" y="-50"/>
+    </contour>
+    <contour>
+      <point x="-14" y="3" type="curve"/>
+      <point x="48" y="3" type="line"/>
+      <point x="55" y="40"/>
+      <point x="106" y="99"/>
+      <point x="305" y="295" type="curve"/>
+      <point x="227" y="295" type="line"/>
+      <point x="44" y="115"/>
+      <point x="-4" y="56"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

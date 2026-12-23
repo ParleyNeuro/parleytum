@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesinglbase" format="2">
+  <advance width="218"/>
+  <unicode hex="201A"/>
+  <outline>
+    <contour>
+      <point x="69" y="97" type="line"/>
+      <point x="-19" y="-99" type="line"/>
+      <point x="26" y="-99" type="line"/>
+      <point x="161" y="97" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

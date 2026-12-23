@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="2">
+  <unicode hex="0301"/>
+  <anchor x="44" y="508" name="_top"/>
+  <outline>
+    <contour>
+      <point x="31" y="600" type="line"/>
+      <point x="52" y="600" type="line"/>
+      <point x="142" y="730" type="line"/>
+      <point x="113" y="730" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.sups" format="2">
+  <advance width="213"/>
+  <unicode hex="00B9"/>
+  <outline>
+    <contour>
+      <point x="120" y="294" type="line"/>
+      <point x="182" y="294" type="line"/>
+      <point x="182" y="714" type="line"/>
+      <point x="120" y="714" type="line"/>
+    </contour>
+    <contour>
+      <point x="31" y="572" type="line"/>
+      <point x="164" y="657" type="line"/>
+      <point x="164" y="714" type="line"/>
+      <point x="120" y="714" type="line"/>
+      <point x="31" y="643" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

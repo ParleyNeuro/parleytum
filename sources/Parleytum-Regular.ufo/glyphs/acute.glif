@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute" format="2">
+  <advance width="254"/>
+  <unicode hex="00B4"/>
+  <outline>
+    <contour>
+      <point x="48" y="600" type="line"/>
+      <point x="113" y="600" type="line"/>
+      <point x="206" y="732" type="line"/>
+      <point x="114" y="732" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="w" format="2">
+  <advance width="748"/>
+  <unicode hex="0077"/>
+  <anchor x="374" y="512" name="top"/>
+  <anchor x="374" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="11" y="512" type="line"/>
+      <point x="176" y="0" type="line"/>
+      <point x="246" y="0" type="line"/>
+      <point x="411" y="512" type="line"/>
+      <point x="336" y="512" type="line"/>
+      <point x="211" y="123" type="line"/>
+      <point x="86" y="512" type="line"/>
+    </contour>
+    <contour>
+      <point x="336" y="512" type="line"/>
+      <point x="501" y="0" type="line"/>
+      <point x="572" y="0" type="line"/>
+      <point x="736" y="512" type="line"/>
+      <point x="661" y="512" type="line"/>
+      <point x="536" y="123" type="line"/>
+      <point x="411" y="512" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

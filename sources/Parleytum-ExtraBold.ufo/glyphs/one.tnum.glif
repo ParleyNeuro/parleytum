@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.tnum" format="2">
+  <advance width="676"/>
+  <outline>
+    <contour>
+      <point x="330" y="0" type="line"/>
+      <point x="506" y="0" type="line"/>
+      <point x="506" y="700" type="line"/>
+      <point x="330" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="170" y="412" type="line"/>
+      <point x="453" y="559" type="line"/>
+      <point x="453" y="700" type="line"/>
+      <point x="330" y="700" type="line"/>
+      <point x="170" y="588" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

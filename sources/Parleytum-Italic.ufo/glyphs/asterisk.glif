@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="379"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="219" y="576" type="line"/>
+      <point x="273" y="576" type="line"/>
+      <point x="302" y="722" type="line"/>
+      <point x="241" y="722" type="line"/>
+    </contour>
+    <contour>
+      <point x="233" y="550" type="line"/>
+      <point x="259" y="602" type="line"/>
+      <point x="130" y="650" type="line"/>
+      <point x="101" y="592" type="line"/>
+    </contour>
+    <contour>
+      <point x="265" y="560" type="line"/>
+      <point x="227" y="592" type="line"/>
+      <point x="118" y="476" type="line"/>
+      <point x="161" y="440" type="line"/>
+    </contour>
+    <contour>
+      <point x="271" y="592" type="line"/>
+      <point x="221" y="560" type="line"/>
+      <point x="283" y="440" type="line"/>
+      <point x="339" y="476" type="line"/>
+    </contour>
+    <contour>
+      <point x="242" y="602" type="line"/>
+      <point x="250" y="550" type="line"/>
+      <point x="397" y="592" type="line"/>
+      <point x="389" y="650" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

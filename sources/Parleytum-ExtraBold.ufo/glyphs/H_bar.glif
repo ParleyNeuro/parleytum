@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="846"/>
+  <unicode hex="0126"/>
+  <outline>
+    <contour>
+      <point x="59" y="0" type="line"/>
+      <point x="243" y="0" type="line"/>
+      <point x="243" y="700" type="line"/>
+      <point x="59" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="603" y="0" type="line"/>
+      <point x="787" y="0" type="line"/>
+      <point x="787" y="700" type="line"/>
+      <point x="603" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="151" y="269" type="line"/>
+      <point x="695" y="269" type="line"/>
+      <point x="695" y="403" type="line"/>
+      <point x="151" y="403" type="line"/>
+    </contour>
+    <contour>
+      <point x="13" y="473" type="line"/>
+      <point x="833" y="473" type="line"/>
+      <point x="833" y="591" type="line"/>
+      <point x="13" y="591" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

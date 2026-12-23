@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0137" format="2">
+  <advance width="528"/>
+  <unicode hex="0137"/>
+  <anchor x="387" y="745" name="top"/>
+  <anchor x="220" y="-205" name="bottom"/>
+  <outline>
+    <component base="k"/>
+    <component base="commaaccentcomb" xOffset="301"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb" format="2">
+  <unicode hex="030B"/>
+  <anchor x="0" y="512" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-127" y="600" type="line"/>
+      <point x="-62" y="600" type="line"/>
+      <point x="31" y="732" type="line"/>
+      <point x="-61" y="732" type="line"/>
+    </contour>
+    <contour>
+      <point x="13" y="600" type="line"/>
+      <point x="78" y="600" type="line"/>
+      <point x="171" y="732" type="line"/>
+      <point x="79" y="732" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

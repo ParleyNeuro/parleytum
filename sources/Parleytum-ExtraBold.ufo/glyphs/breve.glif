@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breve" format="2">
+  <advance width="450"/>
+  <unicode hex="02D8"/>
+  <outline>
+    <contour>
+      <point x="124" y="747" type="curve"/>
+      <point x="34" y="747" type="line"/>
+      <point x="39" y="664"/>
+      <point x="110" y="615"/>
+      <point x="225" y="615" type="curve" smooth="yes"/>
+      <point x="340" y="615"/>
+      <point x="411" y="664"/>
+      <point x="416" y="747" type="curve"/>
+      <point x="326" y="747" type="line"/>
+      <point x="323" y="717"/>
+      <point x="286" y="699"/>
+      <point x="225" y="699" type="curve" smooth="yes"/>
+      <point x="164" y="699"/>
+      <point x="127" y="717"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

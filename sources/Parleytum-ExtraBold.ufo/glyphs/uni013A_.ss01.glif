@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni013A.ss01" format="2">
+  <advance width="332"/>
+  <anchor x="187" y="950" name="top"/>
+  <anchor x="187" y="0" name="bottom"/>
+  <outline>
+    <component base="l.ss01"/>
+    <component base="acutecomb" xOffset="187" yOffset="203"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

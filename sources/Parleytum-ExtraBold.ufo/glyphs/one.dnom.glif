@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.dnom" format="2">
+  <advance width="245"/>
+  <outline>
+    <contour>
+      <point x="102" y="0" type="line"/>
+      <point x="223" y="0" type="line"/>
+      <point x="223" y="420" type="line"/>
+      <point x="102" y="420" type="line"/>
+    </contour>
+    <contour>
+      <point x="22" y="232" type="line"/>
+      <point x="187" y="324" type="line"/>
+      <point x="187" y="420" type="line"/>
+      <point x="102" y="420" type="line"/>
+      <point x="22" y="353" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

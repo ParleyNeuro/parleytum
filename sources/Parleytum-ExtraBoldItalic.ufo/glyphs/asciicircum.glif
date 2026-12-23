@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="556"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="53" y="400" type="line"/>
+      <point x="219" y="400" type="line"/>
+      <point x="330" y="550" type="line"/>
+      <point x="388" y="400" type="line"/>
+      <point x="553" y="400" type="line"/>
+      <point x="437" y="700" type="line"/>
+      <point x="275" y="700" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

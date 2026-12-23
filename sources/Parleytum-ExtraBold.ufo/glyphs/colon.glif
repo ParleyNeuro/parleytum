@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon" format="2">
+  <advance width="290"/>
+  <unicode hex="003A"/>
+  <outline>
+    <contour>
+      <point x="45" y="100" type="curve" smooth="yes"/>
+      <point x="45" y="40"/>
+      <point x="85" y="0"/>
+      <point x="145" y="0" type="curve" smooth="yes"/>
+      <point x="205" y="0"/>
+      <point x="245" y="40"/>
+      <point x="245" y="100" type="curve" smooth="yes"/>
+      <point x="245" y="160"/>
+      <point x="205" y="200"/>
+      <point x="145" y="200" type="curve" smooth="yes"/>
+      <point x="85" y="200"/>
+      <point x="45" y="160"/>
+    </contour>
+    <contour>
+      <point x="45" y="422" type="curve" smooth="yes"/>
+      <point x="45" y="362"/>
+      <point x="85" y="322"/>
+      <point x="145" y="322" type="curve" smooth="yes"/>
+      <point x="205" y="322"/>
+      <point x="245" y="362"/>
+      <point x="245" y="422" type="curve" smooth="yes"/>
+      <point x="245" y="482"/>
+      <point x="205" y="522"/>
+      <point x="145" y="522" type="curve" smooth="yes"/>
+      <point x="85" y="522"/>
+      <point x="45" y="482"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

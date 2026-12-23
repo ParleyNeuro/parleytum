@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni00E5.ss02" format="2">
+  <advance width="570"/>
+  <anchor x="347" y="707" name="top"/>
+  <anchor x="222" y="0" name="bottom"/>
+  <outline>
+    <component base="a.ss02"/>
+    <component base="ringcomb" xOffset="267"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

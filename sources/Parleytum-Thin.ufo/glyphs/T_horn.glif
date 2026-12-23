@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="675"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="90" y="0" type="line"/>
+      <point x="113" y="0" type="line"/>
+      <point x="113" y="700" type="line"/>
+      <point x="90" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="90" y="140" type="line"/>
+      <point x="399" y="140" type="line" smooth="yes"/>
+      <point x="544" y="140"/>
+      <point x="630" y="216"/>
+      <point x="630" y="346" type="curve" smooth="yes"/>
+      <point x="630" y="477"/>
+      <point x="544" y="553"/>
+      <point x="399" y="553" type="curve" smooth="yes"/>
+      <point x="90" y="553" type="line"/>
+    </contour>
+    <contour>
+      <point x="113" y="161" type="line"/>
+      <point x="113" y="532" type="line"/>
+      <point x="396" y="532" type="line" smooth="yes"/>
+      <point x="530" y="532"/>
+      <point x="607" y="464"/>
+      <point x="607" y="346" type="curve" smooth="yes"/>
+      <point x="607" y="229"/>
+      <point x="530" y="161"/>
+      <point x="396" y="161" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

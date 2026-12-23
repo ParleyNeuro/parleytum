@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="794"/>
+  <unicode hex="0394"/>
+  <unicode hex="2206"/>
+  <outline>
+    <contour>
+      <point x="-36" y="0" type="line"/>
+      <point x="158" y="0" type="line"/>
+      <point x="433" y="463" type="line"/>
+      <point x="545" y="0" type="line"/>
+      <point x="740" y="0" type="line"/>
+      <point x="571" y="700" type="line"/>
+      <point x="380" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="0" type="line"/>
+      <point x="643" y="0" type="line"/>
+      <point x="667" y="140" type="line"/>
+      <point x="86" y="140" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

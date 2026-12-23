@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="800" default="400"/>
+  </axes>
+  <sources>
+    <source filename="Parleytum-ThinItalic.ufo" name="m100" familyname="Parleytum" stylename="Thin Italic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Parleytum-Italic.ufo" name="m400" familyname="Parleytum" stylename="Italic">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Parleytum-ExtraBoldItalic.ufo" name="m800" familyname="Parleytum" stylename="ExtraBold Italic">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Parleytum Thin Italic" familyname="Parleytum" stylename="Thin Italic" filename="instance_ufos/Parleytum-ThinItalic.ufo" postscriptfontname="Parleytum-ThinItalic" stylemapfamilyname="Parleytum Thin" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Parleytum ExtraLight Italic" familyname="Parleytum" stylename="ExtraLight Italic" filename="instance_ufos/Parleytum-ExtraLightItalic.ufo" postscriptfontname="Parleytum-ExtraLightItalic" stylemapfamilyname="Parleytum ExtraLight" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Light Italic" familyname="Parleytum" stylename="Light Italic" filename="instance_ufos/Parleytum-LightItalic.ufo" postscriptfontname="Parleytum-LightItalic" stylemapfamilyname="Parleytum Light" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Italic" familyname="Parleytum" stylename="Italic" filename="instance_ufos/Parleytum-Italic.ufo" postscriptfontname="Parleytum-Italic" stylemapfamilyname="Parleytum" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Medium Italic" familyname="Parleytum" stylename="Medium Italic" filename="instance_ufos/Parleytum-MediumItalic.ufo" postscriptfontname="Parleytum-MediumItalic" stylemapfamilyname="Parleytum Medium" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="Parleytum SemiBold Italic" familyname="Parleytum" stylename="SemiBold Italic" filename="instance_ufos/Parleytum-SemiBoldItalic.ufo" postscriptfontname="Parleytum-SemiBoldItalic" stylemapfamilyname="Parleytum SemiBold" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Bold Italic" familyname="Parleytum" stylename="Bold Italic" filename="instance_ufos/Parleytum-BoldItalic.ufo" postscriptfontname="Parleytum-BoldItalic" stylemapfamilyname="Parleytum" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="Parleytum ExtraBold Italic" familyname="Parleytum" stylename="ExtraBold Italic" filename="instance_ufos/Parleytum-ExtraBoldItalic.ufo" postscriptfontname="Parleytum-ExtraBoldItalic" stylemapfamilyname="Parleytum ExtraBold" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

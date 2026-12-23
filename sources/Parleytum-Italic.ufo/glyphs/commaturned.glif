@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturned" format="2">
+  <unicode hex="0312"/>
+  <outline>
+    <contour>
+      <point x="89" y="588" type="line"/>
+      <point x="129" y="718" type="line"/>
+      <point x="89" y="718" type="line"/>
+      <point x="11" y="588" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

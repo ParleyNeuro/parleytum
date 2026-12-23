@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period" format="2">
+  <advance width="169"/>
+  <unicode hex="002E"/>
+  <outline>
+    <contour>
+      <point x="64" y="20" type="curve" smooth="yes"/>
+      <point x="64" y="8"/>
+      <point x="72" y="0"/>
+      <point x="84" y="0" type="curve" smooth="yes"/>
+      <point x="96" y="0"/>
+      <point x="104" y="8"/>
+      <point x="104" y="20" type="curve" smooth="yes"/>
+      <point x="104" y="32"/>
+      <point x="96" y="40"/>
+      <point x="84" y="40" type="curve" smooth="yes"/>
+      <point x="72" y="40"/>
+      <point x="64" y="32"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

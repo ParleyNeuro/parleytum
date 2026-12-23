@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gamma" format="2">
+  <advance width="476"/>
+  <unicode hex="03B3"/>
+  <outline>
+    <contour>
+      <point x="12" y="508" type="line"/>
+      <point x="226" y="0" type="line"/>
+      <point x="250" y="0" type="line"/>
+      <point x="464" y="508" type="line"/>
+      <point x="441" y="508" type="line"/>
+      <point x="238" y="27" type="line"/>
+      <point x="35" y="508" type="line"/>
+    </contour>
+    <contour>
+      <point x="227" y="-205" type="line"/>
+      <point x="249" y="-205" type="line"/>
+      <point x="249" y="11" type="line"/>
+      <point x="227" y="11" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

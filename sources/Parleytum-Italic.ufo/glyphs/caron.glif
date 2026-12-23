@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="336"/>
+  <unicode hex="02C7"/>
+  <outline>
+    <contour>
+      <point x="132" y="732" type="line"/>
+      <point x="186" y="600" type="line"/>
+      <point x="271" y="600" type="line"/>
+      <point x="372" y="732" type="line"/>
+      <point x="299" y="732" type="line"/>
+      <point x="238" y="652" type="line"/>
+      <point x="205" y="732" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

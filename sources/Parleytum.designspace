@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="800" default="400"/>
+  </axes>
+  <sources>
+    <source filename="Parleytum-Thin.ufo" name="m100" familyname="Parleytum" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Parleytum-Regular.ufo" name="m400" familyname="Parleytum" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Parleytum-ExtraBold.ufo" name="m800" familyname="Parleytum" stylename="ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Parleytum Thin" familyname="Parleytum" stylename="Thin" filename="instance_ufos/Parleytum-Thin.ufo" postscriptfontname="Parleytum-Thin" stylemapfamilyname="Parleytum Thin" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Parleytum ExtraLight" familyname="Parleytum" stylename="ExtraLight" filename="instance_ufos/Parleytum-ExtraLight.ufo" postscriptfontname="Parleytum-ExtraLight" stylemapfamilyname="Parleytum ExtraLight" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Light" familyname="Parleytum" stylename="Light" filename="instance_ufos/Parleytum-Light.ufo" postscriptfontname="Parleytum-Light" stylemapfamilyname="Parleytum Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Regular" familyname="Parleytum" stylename="Regular" filename="instance_ufos/Parleytum-Regular.ufo" postscriptfontname="Parleytum-Regular" stylemapfamilyname="Parleytum" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Medium" familyname="Parleytum" stylename="Medium" filename="instance_ufos/Parleytum-Medium.ufo" postscriptfontname="Parleytum-Medium" stylemapfamilyname="Parleytum Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="Parleytum SemiBold" familyname="Parleytum" stylename="SemiBold" filename="instance_ufos/Parleytum-SemiBold.ufo" postscriptfontname="Parleytum-SemiBold" stylemapfamilyname="Parleytum SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Parleytum Bold" familyname="Parleytum" stylename="Bold" filename="instance_ufos/Parleytum-Bold.ufo" postscriptfontname="Parleytum-Bold" stylemapfamilyname="Parleytum" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="Parleytum ExtraBold" familyname="Parleytum" stylename="ExtraBold" filename="instance_ufos/Parleytum-ExtraBold.ufo" postscriptfontname="Parleytum-ExtraBold" stylemapfamilyname="Parleytum ExtraBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

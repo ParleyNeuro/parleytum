@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <anchor x="44" y="508" name="_top"/>
+  <outline>
+    <contour>
+      <point x="90" y="600" type="line"/>
+      <point x="54" y="730" type="line"/>
+      <point x="25" y="730" type="line"/>
+      <point x="69" y="600" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sigma" format="2">
+  <advance width="695"/>
+  <unicode hex="03A3"/>
+  <unicode hex="2211"/>
+  <outline>
+    <contour>
+      <point x="79" y="560" type="line"/>
+      <point x="723" y="560" type="line"/>
+      <point x="748" y="700" type="line"/>
+      <point x="104" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="-20" y="0" type="line"/>
+      <point x="630" y="0" type="line"/>
+      <point x="655" y="140" type="line"/>
+      <point x="5" y="140" type="line"/>
+    </contour>
+    <contour>
+      <point x="104" y="700" type="line"/>
+      <point x="80" y="562" type="line"/>
+      <point x="189" y="350" type="line"/>
+      <point x="5" y="138" type="line"/>
+      <point x="-20" y="0" type="line"/>
+      <point x="213" y="28" type="line"/>
+      <point x="432" y="350" type="line"/>
+      <point x="327" y="672" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

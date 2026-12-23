@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.subs" format="2">
+  <advance width="433"/>
+  <unicode hex="2084"/>
+  <outline>
+    <contour>
+      <point x="226" y="-125" type="line"/>
+      <point x="347" y="-125" type="line"/>
+      <point x="347" y="295" type="line"/>
+      <point x="226" y="295" type="line"/>
+    </contour>
+    <contour>
+      <point x="34" y="-52" type="line"/>
+      <point x="412" y="-52" type="line"/>
+      <point x="412" y="40" type="line"/>
+      <point x="34" y="40" type="line"/>
+    </contour>
+    <contour>
+      <point x="22" y="-52" type="line"/>
+      <point x="126" y="-52" type="line"/>
+      <point x="152" y="31" type="line"/>
+      <point x="298" y="282" type="line"/>
+      <point x="298" y="295" type="line"/>
+      <point x="220" y="295" type="line"/>
+      <point x="22" y="40" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

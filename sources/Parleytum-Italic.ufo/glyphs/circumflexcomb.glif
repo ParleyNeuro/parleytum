@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="45" y="512" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-59" y="600" type="line"/>
+      <point x="14" y="600" type="line"/>
+      <point x="75" y="680" type="line"/>
+      <point x="107" y="600" type="line"/>
+      <point x="181" y="600" type="line"/>
+      <point x="127" y="732" type="line"/>
+      <point x="41" y="732" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

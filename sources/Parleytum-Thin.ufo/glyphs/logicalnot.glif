@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="609"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="64" y="348" type="line"/>
+      <point x="544" y="348" type="line"/>
+      <point x="544" y="368" type="line"/>
+      <point x="64" y="368" type="line"/>
+    </contour>
+    <contour>
+      <point x="523" y="156" type="line"/>
+      <point x="544" y="156" type="line"/>
+      <point x="544" y="358" type="line"/>
+      <point x="523" y="358" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

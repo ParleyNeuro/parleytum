@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="776"/>
+  <unicode hex="00D0"/>
+  <unicode hex="0110"/>
+  <outline>
+    <contour>
+      <point x="24" y="0" type="line"/>
+      <point x="296" y="0" type="line" smooth="yes"/>
+      <point x="541" y="0"/>
+      <point x="711" y="131"/>
+      <point x="750" y="350" type="curve" smooth="yes"/>
+      <point x="788" y="569"/>
+      <point x="664" y="700"/>
+      <point x="419" y="700" type="curve" smooth="yes"/>
+      <point x="147" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="119" y="71" type="line"/>
+      <point x="217" y="629" type="line"/>
+      <point x="399" y="629" type="line" smooth="yes"/>
+      <point x="607" y="629"/>
+      <point x="700" y="533"/>
+      <point x="668" y="350" type="curve" smooth="yes"/>
+      <point x="636" y="167"/>
+      <point x="509" y="71"/>
+      <point x="300" y="71" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="30" y="329" type="line"/>
+      <point x="362" y="329" type="line"/>
+      <point x="373" y="392" type="line"/>
+      <point x="41" y="392" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

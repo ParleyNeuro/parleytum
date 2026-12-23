@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="600"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="60" y="274" type="line"/>
+      <point x="540" y="274" type="line"/>
+      <point x="540" y="342" type="line"/>
+      <point x="60" y="342" type="line"/>
+    </contour>
+    <contour>
+      <point x="251" y="478" type="curve" smooth="yes"/>
+      <point x="251" y="449"/>
+      <point x="271" y="429"/>
+      <point x="300" y="429" type="curve" smooth="yes"/>
+      <point x="329" y="429"/>
+      <point x="349" y="449"/>
+      <point x="349" y="478" type="curve" smooth="yes"/>
+      <point x="349" y="507"/>
+      <point x="329" y="527"/>
+      <point x="300" y="527" type="curve" smooth="yes"/>
+      <point x="271" y="527"/>
+      <point x="251" y="507"/>
+    </contour>
+    <contour>
+      <point x="251" y="138" type="curve" smooth="yes"/>
+      <point x="251" y="109"/>
+      <point x="271" y="89"/>
+      <point x="300" y="89" type="curve" smooth="yes"/>
+      <point x="329" y="89"/>
+      <point x="349" y="109"/>
+      <point x="349" y="138" type="curve" smooth="yes"/>
+      <point x="349" y="167"/>
+      <point x="329" y="187"/>
+      <point x="300" y="187" type="curve" smooth="yes"/>
+      <point x="271" y="187"/>
+      <point x="251" y="167"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>
